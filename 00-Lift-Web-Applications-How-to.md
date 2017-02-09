@@ -19,3 +19,5 @@ Lift и MongoDB (Advanced)
 MongoDB и Rogue (Advanced)	
 Построение REST API (Средне)	
 Интеграция Twitter Bootstrap (Средне)	
+
+сорцы на [GitHub](https://github.com/tuhlmann/packt-lift-howto)
