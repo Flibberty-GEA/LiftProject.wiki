@@ -5,12 +5,12 @@
 
 
 В большинстве случаев у вас есть какие-то общие части на странице, и некоторые, которые изменяют содержание. В шаблоне страницы вы определяете, каким родительским шаблоном вы хотите быть окружены и в каком месте. Например:
->    `<body class="lift:content_id=main">`\n
->        `<div id="main"`
->            `data-lift="surround?with=default;at=content">`
->            ...
->        `</div>`
->    `</body>`
+>       `<body class="lift:content_id=main">`
+>           <div id="main"
+>               data-lift="surround?with=default;at=content">
+>               ...
+>           </div>
+>       </body>
 
 будет окружено шаблоном default.html, приетов наш div id="main" будет вставлен в шаблон default.html в елемент с 
 id="content". Например:
