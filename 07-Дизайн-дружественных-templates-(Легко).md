@@ -17,3 +17,7 @@ id="content". Например:
 > `<div id="content">The main content goes here</div>`
 
 Сам родительский шаблон может быть также окружен другим шаблоном, и так далее. Это полезная функция для извлечения общепринятых частей страницы в базовые шаблоны и выстраивание поверх них, чтобы окончательно определить структуру ваших страниц. Родительский шаблон для этой страницы называется default.html и ищется в папке templates-hidden. Любой файл, который встраивается в страницу ищется в src/main/webapp/templates-hidden. 
+
+Speaking of snippets, it is a mechanism to process parts of your HTML files the same way for built-in snippets as it is for your own. Snippets are pieces of logic that get weaved into the markup. We'll get to this
+
+Говоря о снипетах (snippets), это механизм для обработки частей ваших HTML-файлов точно так же для встроенных фрагментов кода, как и для ваших собственных. Снипеты являются частями логики, которые вплетаются в разметку. Мы вернемся к снипетам позже.
