@@ -5,15 +5,15 @@
 
 
 В большинстве случаев у вас есть какие-то общие части на странице, и некоторые, которые изменяют содержание. В шаблоне страницы вы определяете, каким родительским шаблоном вы хотите быть окружены и в каком месте. Например:
-> <body class="lift:content_id=main">
->  <div id="main"
->   data-lift="surround?with=default;at=content">
+> `<body class="lift:content_id=main">`
+>  `<div id="main"`
+>   `data-lift="surround?with=default;at=content">`
 >   ...
->  </div>
-> </body>
+>  `</div>`
+> `</body>`
 
 будет окружено шаблоном default.html, приетов наш div id="main" будет вставлен в шаблон default.html в елемент с 
 id="content". Например:
-> <div id="content">The main content goes here</div>
+> `<div id="content">The main content goes here</div>`
 
 Сам родительский шаблон может быть также окружен другим шаблоном, и так далее. Это полезная функция для извлечения общепринятых частей страницы в базовые шаблоны и выстраивание поверх них, чтобы окончательно определить структуру ваших страниц. Родительский шаблон для этой страницы называется default.html и ищется в папке templates-hidden. Любой файл, который встраивается в страницу ищется в src/main/webapp/templates-hidden. 
